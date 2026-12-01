@@ -1070,7 +1070,7 @@ dependencies = [
 
 [[package]]
 name = "ironoxide-cli"
-version = "0.4.2-rc.2"
+version = "0.4.2-pre.3"
 dependencies = [
  "futures",
  "ironoxide",
